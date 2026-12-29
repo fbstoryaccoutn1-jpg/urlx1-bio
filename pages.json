@@ -271,6 +271,22 @@
       "redirectDelay": 3,
       "buttons": [],
       "videos": []
+    },
+    "whatsapp0": {
+      "pageId": "59614573-618a-42a5-9eb5-81767bf2533f",
+      "name": "",
+      "username": "",
+      "bio": "",
+      "profileImage": "",
+      "backgroundImage": "",
+      "ogTitle": "WhatsApp",
+      "ogDescription": "",
+      "ogImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKdyeRB1vfbV8nK4FLCpUMhkArwceeJYEbYQev1jV-ZQH35dNDNXmHgekckFuAvfseCGeg8566o4iz4frrd-G7eNpEMtgM5vDKA-O_GwKzlPD4tapD4_N8jxaGZJ-viD9d4BRNmV9uTbVf1xwjBVMBEAUaa-cOhVw5c5JY9WuhT8s8103wJv6fYrd8Re67/w256-h256-p-k-no-nu/whatsapp-button-1.png",
+      "destinationUrl": "https://hai8g.com/4/12544228",
+      "redirectMode": "302",
+      "redirectDelay": 3,
+      "buttons": [],
+      "videos": []
     }
   }
 }
